@@ -1,0 +1,7 @@
+{
+  "name": "Mock Test Portal",
+  "description": "A comprehensive mock test portal for admins to manage exams and students to take them, featuring AI-generated test content and grading.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
